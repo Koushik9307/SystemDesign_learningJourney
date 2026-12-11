@@ -1,0 +1,121 @@
+HTML : HyperText Markup Language.
+It is used to create the structure of web pages.
+
+
+Basic HTML Structure:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+</head>
+
+<body>
+    <h1>Hello World</h1>
+    <p>Welcome to HTML</p>
+</body>
+
+</html>
+
+
+
+Tag	           	 Purpose
+
+<!DOCTYPE html>		Declares HTML5
+<html>	       		Root element
+<head>	        	Contains page metadata
+<title>              	Sets browser tab title
+<body>	        	Contains visible page content
+
+
+<h1>	            Main heading
+<p>	            Paragraph
+<br>	            Line break
+<hr>	            Horizontal line
+<pre>	   	    Preformatted text
+
+
+
+<b>		Bold text
+<strong>	Important text
+<i>		Italic text
+<em>		Emphasized text
+<u>		Underlined text
+<mark>		Highlighted text
+<small>		Smaller text
+<del>		Deleted text
+<ins>		Inserted text
+<sub>		Subscript
+<sup>		Superscript
+
+
+<table>		Creates a table
+<tr>		Table row
+<th>		Table heading
+<td>		Table data
+<thead>		Table header section
+<tbody>		Table body section
+<tfoot>		Table footer section
+<caption>	Table title
+
+
+Symantic tags:
+
+<header>	Header section
+<nav>	Navigation links
+<main>	Main page content
+<section>	Groups related content
+<article>	Independent content
+<aside>	Side content
+<footer>	Footer section
+
+
+Additional tags:
+- <audio>
+- <video>
+- <source>
+- <iframe>
+
+example:
+
+<header>
+    <h1>My Website</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+</nav>
+
+<main>
+    <section>
+        <h2>About Us</h2>
+        <p>Welcome to our website.</p>
+    </section>
+</main>
+
+<footer>
+    <p>Copyright 2026</p>
+</footer>
+
+Attributes:
+Attributes provide additional information about HTML elements.
+
+Important attributes:
+
+  Attribute	Purpose
+
+id		Unique identification
+class	Groups elements for styling
+style	Inline CSS
+href		Link destination
+src		Resource location
+alt		Alternative text
+title	Additional information
+name		Form field name
+value	Input value
+placeholder	Hint inside input
+required	Makes input mandatory
+disabled	Disables an element
+
+

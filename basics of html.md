@@ -66,14 +66,14 @@
 
 ##### 
 
-1. ##### <b>			Bold text
+1. ##### &#x09;		**Bold text**
 2. ##### <strong>		Important text
-3. ##### <i>			Italic text
+3. ##### &#x09;		*Italic text*
 4. ##### <em>			Emphasized text
 5. ##### <u>			Underlined text
 6. ##### <mark>		Highlighted text
 7. ##### <small>		Smaller text
-8. ##### <del>		Deleted text
+8. ##### &#x09;	~~Deleted text~~
 9. ##### <ins>		Inserted text
 10. ##### <sub>		Subscript
 11. ##### <sup>		Superscript
