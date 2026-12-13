@@ -1,0 +1,31 @@
+#div1 {
+    background-color: lightsalmon;
+}
+
+#div2 {
+    background-color: rgb(0, 0, 255);
+}
+
+#div3 {
+    background-color: rgba(0, 255, 0, 0.5);
+}
+
+#div4 {
+    background-color: rgba(0, 255, 0, 1);
+}
+
+#div5 {
+    background-color: #ff0000;
+}
+
+#bgImage {
+    background-image: url('./parrot.jfif');
+    background-repeat: no-repeat;
+    height: 600px;
+    width: 600px;
+    border: 2px solid black;
+    /* background-size: contain; */
+    /* background-position: center; */
+    /* background-position: bottom right; */
+    background-position: bottom left;
+}

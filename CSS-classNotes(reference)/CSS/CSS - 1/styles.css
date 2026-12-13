@@ -1,0 +1,52 @@
+
+
+
+
+@import url('./button.css');
+
+.divClass {
+    background-color: lightskyblue;
+}
+
+/* Contextual / Descendant */
+/* div p {
+    background-color: lightgreen;
+} */
+
+/* Child Selector */
+/* div > p {
+    background-color: lightgreen;
+} */
+
+/* Adjacent Sibling */
+p ~ span {
+    background-color: green;
+}
+
+
+table, td, th {
+    border: 2px solid black;
+    border-radius: 5px;
+    border-collapse: collapse;
+    padding: 5px;
+}
+
+/* tbody  tr:first-child, tbody  tr:last-child {
+    background-color: lightgray;
+} */
+
+/* tbody  tr:nth-child(4) {
+    background-color: lightgray;
+} */
+
+/* tbody  tr:nth-last-child(2) {
+    background-color: lightgray;
+} */
+
+tbody tr:nth-of-type(odd) {
+    background-color: lightgreen;
+}
+
+p::first-letter {
+    font-size: 30px;
+}

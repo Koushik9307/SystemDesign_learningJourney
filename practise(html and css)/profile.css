@@ -1,0 +1,252 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e8f0ff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #173b70;
+    color: white;
+
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Navigation Styling */
+
+nav a {
+    color: white;
+    text-decoration: none;
+
+    margin-left: 20px;
+
+    font-size: 18px;
+}
+
+
+/* Navigation Hover Effect */
+
+nav a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+
+/* Main Profile Card */
+
+.profile-card {
+    background-color: white;
+
+    width: 750px;
+
+    margin: 40px auto;
+
+    padding: 25px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 4px 10px gray;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+}
+
+
+/* Profile Image */
+
+.profile-card img {
+    width: 200px;
+    height: 250px;
+
+    border: 3px solid blue;
+
+    border-radius: 10px;
+
+    object-fit: cover;
+}
+
+
+/* Profile Information */
+
+.profile-info h2 {
+    color: #173b70;
+
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+
+.profile-info h3 {
+    color: gray;
+
+    margin-bottom: 15px;
+}
+
+
+.profile-info p {
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    margin-top: 15px;
+}
+
+
+/* Button Styling */
+
+button {
+    background-color: #2165c5;
+
+    color: white;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    margin-top: 20px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+
+button:hover {
+    background-color: #173b70;
+}
+
+
+/* Skills Section */
+
+.skills {
+    background-color: white;
+
+    width: 750px;
+
+    margin: 20px auto;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    border: 1px solid #ccc;
+}
+
+
+.skills h2 {
+    background-color: #c8dcff;
+
+    padding: 12px;
+
+    color: #173b70;
+}
+
+
+.skills ul {
+    display: flex;
+
+    justify-content: space-around;
+
+    padding: 20px;
+
+    list-style-type: square;
+}
+
+
+.skills li {
+    font-size: 18px;
+}
+
+
+/* About Section */
+
+.about {
+    background-color: white;
+
+    width: 750px;
+
+    margin: 20px auto;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    border: 1px solid #ccc;
+}
+
+
+.about h2 {
+    background-color: #c8dcff;
+
+    padding: 10px;
+
+    color: #173b70;
+}
+
+
+.about p {
+    font-size: 18px;
+
+    padding: 15px;
+}
+
+
+/* Contact Section */
+
+.contact {
+    background-color: white;
+
+    width: 750px;
+
+    margin: 20px auto;
+
+    padding: 20px;
+
+    border-radius: 10px;
+}
+
+
+.contact h2 {
+    color: #173b70;
+
+    margin-bottom: 15px;
+}
+
+
+.contact p {
+    margin: 10px;
+}
+
+
+
+
+footer {
+    background-color: #173b70;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 30px;
+}
